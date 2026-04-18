@@ -1,0 +1,106 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.3);
+}
+
+body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    /* --- ANIMATED MESH GRADIENT BACKGROUND --- */
+    background: linear-gradient(-45deg, #f3f4f7, #e3eeff, #f1f0ff, #e8f5f1);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    min-height: 100vh;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glassmorphism Card Style */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px); /* This creates the frost effect */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.12);
+}
+
+/* Login Page Specific Background */
+.login-container {
+    background: radial-gradient(circle at top left, #4361ee, transparent),
+                radial-gradient(circle at bottom right, #7209b7, transparent);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Table Enhancements */
+.table {
+    --bs-table-bg: transparent;
+}
+
+.avatar-circle {
+    background: linear-gradient(135deg, #4361ee, #7209b7);
+    color: white !important;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-weight: 600;
+}
+/* 1. Target the absolute base of the website */
+html, body, #root, .App {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    min-height: 100vh !important;
+    /* This creates the beautiful moving gradient */
+    background: linear-gradient(-45deg, #4361ee, #7209b7, #4cc9f0, #480ca8) !important;
+    background-size: 400% 400% !important;
+    animation: gradientAnimation 15s ease infinite !important;
+    overflow-x: hidden !important;
+}
+
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 2. Style the Login Container to center everything */
+.login-container {
+    height: 100vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* 3. The Frosted Glass Effect */
+.glass-card {
+    background: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(15px) !important;
+    -webkit-backdrop-filter: blur(15px) !important;
+    border-radius: 30px !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15) !important;
+}

@@ -1,0 +1,16 @@
+# Java / STS
+target/
+!.mvn/wrapper/maven-wrapper.jar
+bin/
+.settings/
+.project
+.classpath
+
+# Node / React
+node_modules/
+build/
+.env
+.DS_Store
+
+# Log files
+*.log
